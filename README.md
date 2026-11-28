@@ -44,6 +44,12 @@ git -C mathlib4 checkout 0df444a360eaa60ab8c11dca51a86af692955474
 
 The joint theorem `GaussianCatalan.primitive_gaussian_fermat_catalan` uses `propext`, `Classical.choice` and `Quot.sound`.
 
+### Comparison with earlier examples
+
+Even though all three powered terms lie on the imaginary axis, this identity cannot be obtained by rotating an ordinary integer Fermat-Catalan solution. In such a solution, the absolute value of every term is an integer perfect power. Here the first term has absolute value $2w^2=2^7m^2$, where $m=181{,}383{,}905{,}967{,}599$ is odd. Any perfect-power exponent greater than one would have to divide 7. A seventh power would require $m$ itself to be a seventh power, whereas $108^7<m<109^7$.
+
+For Gaussian examples, compare the sorted squared magnitudes of the **powered terms**. They survive conjugation, multiplication by units, changes of side and rewriting a term with a different exponent. An independent calculation found no match among 16 Gaussian representatives and seven additional entries attributed to Singh on Pegg's page. It also recovers the quartic invariant by a different computation. Run `python3 -I compare.py` to reproduce the comparisons. [Independent checker](compare.py) · [Earlier examples](https://math.stackexchange.com/questions/69291/complex-solutions-for-fermat-catalan-conjecture)
+
 ### Context and attribution
 
 Ed Pegg Jr. offered US $10 for each new example or class. The three base norms distinguish this identity from the examples on his page and in his Math Stack Exchange discussion, even after permuting the bases, multiplying by units or conjugating. Historical priority and any award remain to be confirmed. [Pegg's original challenge](https://www.mathpuzzle.com/Gaussians.html) · [Pegg's question and the earlier examples](https://math.stackexchange.com/questions/69291/complex-solutions-for-fermat-catalan-conjecture)
